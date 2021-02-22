@@ -10,6 +10,8 @@ The main 3 are
 
 There are also 4 pathfinding logs, one for each pathfinding thread. Which pathfinding thread gets used is random, so you have to consolidate these if you're looking for something.
 
+And the particle engine has its own thread also.
+
 If you wish to print something to the log, use mj:log(), and it will go to the output file assigned to the current thread. If you're overriding anything in scripts/common/, then it might not be immediately clear which log file will get the output, given that code can be used on any thread. But the way the game has been split client/server and main/logic should hopefully make sense pretty quick.
 
 as well as mj:log there is:
