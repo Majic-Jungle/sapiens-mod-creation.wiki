@@ -1,6 +1,6 @@
 Most of the log files are stored within the individual world directories.
 
-There are some logs in AppData/roaming/sapiens/ and these are only used when no world is loaded. Once you load up a world, it's all redirected to the files in AppData/roaming/sapiens/players/playerID/worlds/worldID.
+There are some logs in AppData/roaming/sapiens/ and these are only used when no world is loaded. Once you load up a world, it's all redirected to the files in AppData/roaming/sapiens/players/playerID/worlds/worldID/logs.
 
 Each game thread has its own log file. 
 The main 3 are 
