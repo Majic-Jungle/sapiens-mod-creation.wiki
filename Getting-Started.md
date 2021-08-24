@@ -1,5 +1,3 @@
-## Getting Started
-
 Getting started modding Sapiens only requires a couple of minutes and at least 2 files, modInfo.lua and a "payload" file, the file that's being modified.
 
 To start modding, create a new directory under `AppData/Roaming/majicjungle/sapiens/mods`. This is where your mod lives, and any subdirectories will imitate the vanilla game folder structure. For example, someone making changes to notification sounds (in `common/notificationSound.lua`) would create a folder within the mod called `common`, then put the new notificationSound.lua file in there. Most things can be found in the common folder, but UI, animations and shaders are under mainThread.
