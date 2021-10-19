@@ -24,7 +24,7 @@ For quickly seeing values you've changed, the `mj:log()` function logs values to
 
 Pressing `c` opens the in-game console, you can mjrequire files and mj:log, which logs to the console.
 
-More information on logging can be found under [Logging](https://github.com/Majic-Jungle/sapiens-mod-creation/wiki/Logging) in the wiki.
+[More information on Logging](https://github.com/Majic-Jungle/sapiens-mod-creation/wiki/Logging)
 
 ### mjrequire
 The `mjrequire` keyword is similar to other "require" or "include" calls, and the root directory for the require paths is the game's scripts directory, under the `GameResources` folder in the install location. Note that the .lua file extension is not included in the module name.
@@ -37,6 +37,8 @@ local typeMaps = mjrequire "common/typeMaps"
 ### TypeMaps
 
 TypeMaps are a common way for stored data in Sapiens to be organized and accessed. They can be created by requiring "common/typeMaps" and calling the `createMap` function, passing in a name and a table to start with.
+
+[More information on Type Maps](https://github.com/Majic-Jungle/sapiens-mod-creation/wiki/Type-Maps)
 
 <br>
 <br>
