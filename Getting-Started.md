@@ -14,7 +14,7 @@ local modInfo = {
 return modInfo
 ```
 
-The mod type is important because it determines how your mod is loaded. On world creation, any enabled world mods are enabled in the new world, and can't be changed or removed later. World mods affect in-game things, like world generation or hunger values. App mods affect things like the UI, and can be toggled freely.
+The mod type is important because it determines how your mod is loaded. On world creation, any enabled world mods are enabled in the new world, and can't be changed or removed later. World mods affect in-game things, like world generation, or adding new types of objects or behaviors, and should always be used for anything that might need to store or load state in a world save. App mods are for more basic look and feel, UI, and simple tweaks, and can be toggled by players freely.
 
 You can add other properties like `preview`, `version`, and `website` to the modInfo file. Preview images should be at least 100x100. Smaller sizes will work but might have some visual issues. A full modInfo example file can be found [here](https://github.com/Majic-Jungle/sapiens-mod-creation/blob/master/Examples/bin/BlueUI-Lua-app-example/modInfo.lua).
 
