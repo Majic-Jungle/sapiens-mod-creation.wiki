@@ -14,5 +14,6 @@ One other thing to note is that _World_ Mods are installed when you create a wor
 
 Here are some more important topics:
 
-* [Logging](https://github.com/mjdave/sapiens-mod-creation/wiki/Logging)
-* [Lua Documentation](https://github.com/mjdave/sapiens-mod-creation/wiki/Lua-Documentation)
+* [Logging](https://github.com/Majic-Jungle/sapiens-mod-creation/wiki/Logging)
+* [Lua Documentation](https://github.com/Majic-Jungle/sapiens-mod-creation/wiki/Lua-Documentation)
+* [Localizations](https://github.com/Majic-Jungle/sapiens-mod-creation/wiki/Localizations)
