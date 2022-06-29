@@ -12,12 +12,12 @@ The example shows both how to add a whole new language, and also how to add new 
 
 The game looks for localizations in 3 places.
 1. GameResources/localizations
-2. AppData/Roaming/majicjungle/sapiens/mods/*/localizations
+2. AppData/Roaming/majicjungle/sapiens/mods/*/localizations (for enabled mods)
 3. AppData/Roaming/majicjungle/sapiens/localizations
 
 The name of the directory is the unique key used to identify a given locale/language. So if the game finds multiple directories all named "en_us" in different locations, it will append to the existing ones. If a conflict is found, the localizations that are loaded later will be used, and not the earlier ones. So if the built-in English translation for "ui_action_createWorld" is "Create World" and a mod provides English translations, and sets that value to something different, it will win. And if the user has their own localizations in AppData/Roaming/majicjungle/sapiens/localizations, then that will win over everything.
 
-So for testing, it's a good idea to work on new localizations in AppData/Roaming/majicjungle/sapiens/localizations. Once you are happy, you can create a proper mod for it, and move your localizations to the correct place in your mod. Don't forget to actually select your language in the Settings panel in-game.
+So for testing, it's a good idea to work on new localizations in AppData/Roaming/majicjungle/sapiens/localizations. Once you are happy, you can create a proper mod for it, and move your localizations to the correct place in your mod. Don't forget to actually select your language in the Settings panel in-game. And if you are working on an actual mod, or are trying to get an installed language mod working, don't forget to enable it from the Mods panel in the main menu.
 
 # Debugging
 
