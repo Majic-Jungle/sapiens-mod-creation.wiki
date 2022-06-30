@@ -33,4 +33,4 @@ Place your mod directory in AppData/Roaming/majicjungle/sapiens/mods, and you ca
 
 Once it is on Steam Workshop, for players to use your localizations mod, they first need to subscribe to your mod from within Steam. Then Steam will download the mod automatically. Once the mod has been downloaded, the player will need to restart Sapiens, and then they will see it in the list of available mods on the panel in the main menu. They need to enable it there, restart Sapiens, and it will then be added to the list of languages in-game in the pull down menu under Settings->General.
 
-For more information about releasing Sapiens mods on Steam Workshop, see https://github.com/Majic-Jungle/sapiens-mod-creation/wiki/Releasing-Mods-on-Steam-Workshop
+For more information about releasing Sapiens mods on Steam Workshop, see [Releasing Mods on Steam Workshop](https://github.com/Majic-Jungle/sapiens-mod-creation/wiki/Releasing-Mods-on-Steam-Workshop)
