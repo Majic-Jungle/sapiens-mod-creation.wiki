@@ -10,10 +10,12 @@ However Lua scripts have a particular format. You create and return an object ta
 
 Mostly onLoad will get called before any vanilla functions, so you can override them and either call your own code before or after. Some vanilla scripts do their initialization immediately when the script is loaded however, which could cause problems. Let me (Dave) know if you hit issues like this, and I'll sort them out in the vanilla code. Also many of the vanilla scripts will have local variables that you really want access to. Let me know and I'll sort that out too.
 
-One other thing to note is that _World_ Mods are installed when you create a world. The UI for turning on and off world mods will likely move to the world creation screen, but at the moment, turning them on and off in the mods menu only affects what will happen the next time you create a world. Once you create a world, any enabled mods are copied to within the world save directory within players/playerID/worldID. From then on, you can't turn them off, or install any other world mods. So if you want to test changes to a world mod within an already created world, you will want to make the changes there, or replace that mod directory with a symbolic link.
+One other thing to note is that _World_ Mods are installed when you create a world. The UI for turning on and off world mods is in the world creation screen. Once you create a world, any enabled mods are copied to within the world save directory within players/playerID/worldID. From then on, you can't turn them off, or install any other world mods via the UI, though you can do so manually. So if you want to test changes to a world mod within an already created world, you will want to make the changes there, or replace that mod directory with a symbolic link.
 
 Here are some more important topics:
 
+* [Getting Started](https://github.com/Majic-Jungle/sapiens-mod-creation/wiki/Getting-Started)
 * [Logging](https://github.com/Majic-Jungle/sapiens-mod-creation/wiki/Logging)
 * [Lua Documentation](https://github.com/Majic-Jungle/sapiens-mod-creation/wiki/Lua-Documentation)
 * [Localizations](https://github.com/Majic-Jungle/sapiens-mod-creation/wiki/Localizations)
+* [Releasing Mods on Steam Workshop](https://github.com/Majic-Jungle/sapiens-mod-creation/wiki/Releasing-Mods-on-Steam-Workshop)
