@@ -22,3 +22,13 @@ So for testing, it's a good idea to work on new localizations in AppData/Roaming
 # Debugging
 
 The game will log any missing translations as you play. Many of them are loaded up when you launch the game, but not all, so you might need to play through for a bit to find all of them, or cross check against the vanilla localizations. Missing localizations will be logged to AppData/Roaming/majicjungle/sapiens/mainLog.log when in the main menu, and also AppData/Roaming/majicjungle/sapiens/players/[playerID]/worlds/[worldID]/logs/mainLog.log once a world has loaded.
+
+# Releasing
+
+If you are releasing localizations as a standalone package, you have two options. One is to simply share the directory you have created, and instruct people to put it in their AppData/Roaming/majicjungle/sapiens/localizations directory.
+
+The other option is to distribute it as a full mod. Have a look at the [Getting Started Instructions](https://github.com/Majic-Jungle/sapiens-mod-creation/wiki/Getting-Started) for how to create a mod package. Create a directory for your mod, create a modInfo.lua file, and a directory with the name "localizations", and then place your "xx_xx" directory inside there.
+
+Place your mod directory in AppData/Roaming/majicjungle/sapiens/mods, and you can then enable, test and upload your mod to Steam Workshop via the in-game buttons in the Mods panel from the main menu.
+
+Once it is on Steam Workshop, for players to use your localizations mod, they first need to subscribe to your mod from within Steam. Then Steam will download the mod automatically. Once the mod has been downloaded, the player will need to restart Sapiens, and then they will see it in the list of available mods on the panel in the main menu. They need to enable it there, restart Sapiens, and it will then be added to the list of languages in-game in the pull down menu under Settings->General.
