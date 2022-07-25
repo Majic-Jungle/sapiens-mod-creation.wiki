@@ -1,10 +1,20 @@
-# Overview
+# Overview & Installation
 
 For now, translations in Sapiens are provided via mods.
 
-Translation mods can be found on Steam Workshop (once they become available), or can be installed manually in AppData/Roaming/majicjungle/sapiens/mods.
+Translation mods can be found on [Steam Workshop](https://steamcommunity.com/app/1060230/workshop/), or can be installed manually in AppData/Roaming/majicjungle/sapiens/mods.
 
-This documentation focuses on how to create a new translation mod, and also how to properly set up localization support in your own mods.
+To install a translation mod from Steam Workshop:
+- Visit the workshop via [this link](https://steamcommunity.com/workshop/browse/?appid=1060230&browsesort=trend&section=readytouseitems) and make sure you are logged into Steam
+- Find the mod you want to install, and hit the green plus "Subscribe" button
+- Wait for Steam to download the mod to your PC
+- Restart Sapiens
+- From the main menu in Sapiens, select "Mods", and enable the mod you have installed by ticking the box next to it
+- Hit "Apply", wait for the game to relaunch
+- From the main menu in Sapiens, select "Settings", and choose the newly installed language from the "Language" pull down menu at the top
+
+# Creating a Translation Mod
+This is how to create a new translation mod, and also how to properly set up localization support in your own mods.
 
 The built in localizations can be found in GameResources/localizations. To create and work on a new translation, you can copy the en_us directory from there and put it in AppData/Roaming/majicjungle/sapiens/localizations. If you are creating a content mod, and need to provide your own localizations, then it might be a good idea to take a look at the example mod [here](https://github.com/Majic-Jungle/sapiens-mod-creation/tree/master/Examples/bin/localizationAddition-example).
 
