@@ -29,6 +29,17 @@ The name of the directory is the unique key used to identify a given locale/lang
 
 So for testing, it's a good idea to work on new localizations in AppData/Roaming/majicjungle/sapiens/localizations. Once you are happy, you can create a proper mod for it, and move your localizations to the correct place in your mod. Don't forget to actually select your language in the Settings panel in-game. And if you are working on an actual mod, or are trying to get an installed language mod working, don't forget to enable it from the Mods panel in the main menu.
 
+To change the displayed language name, or to select a language specific font, you can create/modify the info.lua file which should be located next to the individual localization files at localizations/xx_xx/info.lua. Mods can add their own fonts, though it's tricky to create the required textures and .fnt files. There are a number of built-in fonts, located in GameResources/fonts. Here is an example which specifies the built-in Korean font, to render Korean characters.
+
+`local info = {
+    displayName = "Korean",
+    lightFont = "korean",
+    titleFont = "korean",
+    consoleFont = "korean",
+}
+
+return info`
+
 # Debugging
 
 The game will log any missing translations as you play. Many of them are loaded up when you launch the game, but not all, so you might need to play through for a bit to find all of them, or cross check against the vanilla localizations. Missing localizations will be logged to AppData/Roaming/majicjungle/sapiens/mainLog.log when in the main menu, and also AppData/Roaming/majicjungle/sapiens/players/[playerID]/worlds/[worldID]/logs/mainLog.log once a world has loaded.
