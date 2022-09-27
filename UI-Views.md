@@ -2,7 +2,7 @@ Full list of all Views.
 
 This is very much a WIP, I'll add more information and fill in the types for functions and properties soon.
 
-##View
+## View
 
 #initializer
 View.new(View parentView)
